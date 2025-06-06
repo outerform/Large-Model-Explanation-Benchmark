@@ -1,0 +1,14 @@
+LLM-Research/Meta-Llama-3.1-8B-Instruct llama_8B
+LLM-Research/Meta-Llama-3.1-70B-Instruct llama_70B
+Qwen/Qwen2.5-1.5B-Instruct  qwen_1.5B
+Qwen/Qwen2.5-0.5B-Instruct  qwen_0.5B
+Qwen/Qwen2.5-14B-Instruct   qwen_1.5B
+Qwen/Qwen2.5-1.5B-Instruct  qwen_14B
+Qwen/Qwen2.5-32B-Instruct   qwen_32B
+Qwen/Qwen2.5-3B-Instruct    qwen_3B
+Qwen/Qwen2.5-7B-Instruct    qwen_7B
+Qwen/Qwen2.5-72B-Instruct   qwen_72B
+gpt-4o-2024-11-20   gpt-4o
+gpt-4o-mini-2024-07-18   gpt-4o-mini
+gchhablani/bert-base-cased-finetuned-sst2
+deepseek-chat    deepseekv3

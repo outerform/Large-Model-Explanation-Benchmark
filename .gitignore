@@ -1,0 +1,106 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# VS Code settings
+.vscode/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+debug.log
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+
+# pyre
+.pyre/
+
+# pytype
+typecheck/
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# Data, models, and results
+*.7z
+*.zip
+*.tar.gz
+*.tar
+*.rar
+*.h5
+*.pth
+*.ckpt
+*.pt
+*.npz
+*.npy
+*.csv
+*.tsv
+*.log
+*.out
+*.bak
+*.tmp
+*.swp
+*.swo
+
+# MacOS
+.DS_Store
+__MACOSX/
+
+# System files
+Thumbs.db
+Desktop.ini
+
+# Environment files
+.env
+.venv
+*.env
+*.venv
+
+# Others
+*.orig
+
